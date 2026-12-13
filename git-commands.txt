@@ -1,0 +1,6 @@
+G:\Spring-Boot\bulkFileUpload>git init
+G:\Spring-Boot\bulkFileUpload>git add .
+G:\Spring-Boot\bulkFileUpload>git commit -m "Initial commit"
+G:\Spring-Boot\bulkFileUpload>git branch -M main
+G:\Spring-Boot\bulkFileUpload>git remote add origin git@github.com:SHUBHAM-BHATTACHARYA/Bulk-File-Upload-Spring-Boot-Kafka.git
+G:\Spring-Boot\bulkFileUpload>git push -u origin main
